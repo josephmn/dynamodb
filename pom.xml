@@ -10,30 +10,50 @@
 	</parent>
 	<groupId>com.aws</groupId>
 	<artifactId>dynamodb</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>1.0.0</version>
 	<name>dynamodb</name>
 	<description>Demo project for Spring Boot and DynamoDB crud</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
+	<url>https://github.com/josephmn/dynamodb.git</url>
+    <developers>
+        <developer>
+            <id>developer1</id>
+            <name>Joseph Magallanes</name>
+            <email>josephcarlos.jcmn@gmail.com</email>
+            <roles>
+                <role>software engineer</role>
+            </roles>
+            <timezone>América/Perú</timezone>
+        </developer>
+    </developers>
+    <scm>
+        <connection>scm:git:https://github.com/josephmn/dynamodb.git</connection>
+        <developerConnection>scm:git:https://github.com/josephmn/dynamodb.git</developerConnection>
+        <url>https://github.com/josephmn/dynamodb</url>
+        <tag>1.0.0</tag>
+    </scm>
 	<properties>
 		<java.version>17</java.version>
 	</properties>
 	<dependencies>
+        <!-- Spring WebFlux -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webflux</artifactId>
 		</dependency>
+
+        <!-- AWS SDK DynamoDB (async client include) -->
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>dynamodb</artifactId>
+            <version>2.33.5</version>
+        </dependency>
+
+        <!-- DynamoDB Enhanced Async Client -->
+        <dependency>
+            <groupId>software.amazon.awssdk</groupId>
+            <artifactId>dynamodb-enhanced</artifactId>
+            <version>2.33.5</version>
+        </dependency>
 
 		<dependency>
 			<groupId>org.projectlombok</groupId>
